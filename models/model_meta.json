@@ -1,0 +1,11 @@
+{
+  "model": "GradientBoostingClassifier",
+  "threshold": 0.04,
+  "trained_on": "train+val (8000 rows)",
+  "metrics_on_test": {
+    "recall": 0.956,
+    "precision": 0.411,
+    "f1": 0.575,
+    "roc_auc": 0.99
+  }
+}

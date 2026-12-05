@@ -1,0 +1,1 @@
+\copy sensors_raw (id, product_id, product_type, air_temp_k, process_temp_k, rotational_speed_rpm, torque_nm, tool_wear_min, machine_failure, twf, hdf, pwf, osf, rnf) FROM 'C:/pdm-project/data/raw/ai4i2020.csv' WITH (FORMAT csv, HEADER true)
